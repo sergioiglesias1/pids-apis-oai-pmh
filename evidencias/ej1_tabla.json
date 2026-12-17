@@ -1,0 +1,91 @@
+[
+  {
+    "tipo":"DOI dataset",
+    "identificador":"10.5061\/dryad.gtht76hmd",
+    "url_resolucion":"https:\/\/doi.org\/10.5061\/dryad.gtht76hmd",
+    "saltos":1,
+    "destino_final":"https:\/\/datadryad.org\/dataset\/doi:10.5061\/dryad.gtht76hmd",
+    "http_final":200,
+    "api":"https:\/\/api.datacite.org\/dois\/10.5061\/dryad.gtht76hmd",
+    "tipo_api":"Dataset",
+    "titulo_nombre":"Temperature mesocosm data",
+    "version":"2",
+    "concepto_o_valor":null,
+    "agencia":"DataCite"
+  },
+  {
+    "tipo":"DOI software",
+    "identificador":"10.5281\/zenodo.25037588",
+    "url_resolucion":"https:\/\/doi.org\/10.5281\/zenodo.25037588",
+    "saltos":2,
+    "destino_final":"https:\/\/zenodo.org\/records\/25037588",
+    "http_final":200,
+    "api":"https:\/\/api.datacite.org\/dois\/10.5281\/zenodo.25037588",
+    "tipo_api":"Software",
+    "titulo_nombre":"scikit-learn",
+    "version":"1.10.0",
+    "concepto_o_valor":"10.5281\/zenodo.591564",
+    "agencia":"DataCite"
+  },
+  {
+    "tipo":"DOI artículo",
+    "identificador":"10.1038\/s41586-020-2649-2",
+    "url_resolucion":"https:\/\/doi.org\/10.1038\/s41586-020-2649-2",
+    "saltos":1,
+    "destino_final":"https:\/\/www.nature.com\/articles\/s41586-020-2649-2",
+    "http_final":200,
+    "api":"https:\/\/api.crossref.org\/works\/10.1038\/s41586-020-2649-2",
+    "tipo_api":"journal-article",
+    "titulo_nombre":"Array programming with NumPy",
+    "version":null,
+    "concepto_o_valor":[
+      "Nature"
+    ],
+    "agencia":"Crossref"
+  },
+  {
+    "tipo":"ORCID",
+    "identificador":"0000-0002-1825-0097",
+    "url_resolucion":"https:\/\/orcid.org\/0000-0002-1825-0097",
+    "saltos":0,
+    "destino_final":"https:\/\/orcid.org\/0000-0002-1825-0097",
+    "http_final":200,
+    "api":"https:\/\/pub.orcid.org\/v3.0\/0000-0002-1825-0097\/person",
+    "tipo_api":"person",
+    "titulo_nombre":"Josiah Carberry",
+    "version":null,
+    "concepto_o_valor":null,
+    "agencia":null
+  },
+  {
+    "tipo":"Handle",
+    "identificador":"10261\/117845",
+    "url_resolucion":"https:\/\/hdl.handle.net\/10261\/117845",
+    "saltos":1,
+    "destino_final":"https:\/\/digital.csic.es\/handle\/10261\/117845",
+    "http_final":200,
+    "api":"https:\/\/hdl.handle.net\/api\/handles\/10261\/117845 + https:\/\/digital.csic.es\/dspace-oai\/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai%3Adigital.csic.es%3A10261%2F117845",
+    "tipo_api":"info:eu-repo\/semantics\/article",
+    "titulo_nombre":"Annotated checklist of brachyuran crabs (Crustacea: Decapoda) of the Iberian Peninsula (SW Europe)",
+    "version":null,
+    "concepto_o_valor":"https:\/\/digital.csic.es\/handle\/10261\/117845",
+    "agencia":null
+  },
+  {
+    "tipo":"ROR",
+    "identificador":"02gfc7t72",
+    "url_resolucion":"https:\/\/ror.org\/02gfc7t72",
+    "saltos":0,
+    "destino_final":"https:\/\/ror.org\/02gfc7t72",
+    "http_final":429,
+    "api":"https:\/\/api.ror.org\/v2\/organizations\/02gfc7t72",
+    "tipo_api":[
+      "funder",
+      "government"
+    ],
+    "titulo_nombre":"Consejo Superior de Investigaciones Científicas",
+    "version":null,
+    "concepto_o_valor":"estado: active",
+    "agencia":null
+  }
+]

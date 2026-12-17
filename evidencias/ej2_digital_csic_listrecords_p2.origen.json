@@ -1,0 +1,12 @@
+{
+  "url_solicitada": "https://digital.csic.es/dspace-oai/request?verb=ListRecords&resumptionToken=oai_dc%2F2026-12-01T00%3A00%3A00Z%2F2026-12-01T23%3A59%3A59Z%2F%2F100",
+  "url_final": "https://digital.csic.es/dspace-oai/request?verb=ListRecords&resumptionToken=oai_dc%2F2026-12-01T00%3A00%3A00Z%2F2026-12-01T23%3A59%3A59Z%2F%2F100",
+  "metodo": "GET",
+  "estado_http": 200,
+  "content_type": "application/xml;charset=UTF-8",
+  "fecha_http": "Thu, 10 Dec 2026 16:47:02 GMT",
+  "saltos": [],
+  "cuerpo_guardado": true,
+  "recuperada_utc": "2026-12-10T16:47:03.007064+00:00",
+  "origen": "petición en vivo"
+}

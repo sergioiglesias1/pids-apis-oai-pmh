@@ -1,0 +1,62 @@
+[
+  {
+    "repositorio":"DIGITAL.CSIC",
+    "granularidad":"YYYY-MM-DDThh:mm:ssZ",
+    "deletedRecord":"transient",
+    "earliestDatestamp":"1994-12-31T23:00:00Z",
+    "n_formatos":13,
+    "oai_dc":true,
+    "formatos":[
+      "didl",
+      "mods",
+      "ore",
+      "mets",
+      "datacite",
+      "oai_cerif_openaire",
+      "dim",
+      "uketd_dc",
+      "qdc",
+      "oai_dc",
+      "rdf",
+      "marc",
+      "etdms"
+    ],
+    "sets_pag1":100,
+    "sets_token":true,
+    "sets_error":[
+
+    ],
+    "intervalo":"2026-12-01T00:00:00Z → 2026-12-01T23:59:59Z",
+    "completeListSize":"200",
+    "token_p1":true,
+    "paginas":2,
+    "registros":200,
+    "eliminados":0
+  },
+  {
+    "repositorio":"HAL",
+    "granularidad":"YYYY-MM-DD",
+    "deletedRecord":"no",
+    "earliestDatestamp":"2002-09-23",
+    "n_formatos":5,
+    "oai_dc":true,
+    "formatos":[
+      "oai_dc",
+      "oai_dcterms",
+      "oai_openaire",
+      "oai_datacite",
+      "xml-tei"
+    ],
+    "sets_pag1":10424,
+    "sets_token":false,
+    "sets_error":[
+
+    ],
+    "intervalo":"2026-12-01 → 2026-12-01",
+    "completeListSize":"10975",
+    "token_p1":true,
+    "paginas":2,
+    "registros":200,
+    "eliminados":0
+  }
+]

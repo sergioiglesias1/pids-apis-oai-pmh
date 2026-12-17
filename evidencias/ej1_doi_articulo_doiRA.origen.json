@@ -1,0 +1,12 @@
+{
+  "url_solicitada": "https://doi.org/doiRA/10.1038/s41586-020-2649-2",
+  "url_final": "https://doi.org/doiRA/10.1038/s41586-020-2649-2",
+  "metodo": "GET",
+  "estado_http": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "fecha_http": "Thu, 10 Dec 2026 16:46:58 GMT",
+  "saltos": [],
+  "cuerpo_guardado": true,
+  "recuperada_utc": "2026-12-10T16:46:58.254807+00:00",
+  "origen": "petición en vivo"
+}

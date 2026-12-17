@@ -1,0 +1,12 @@
+{
+  "url_solicitada": "https://api.ror.org/v2/organizations/024mrxd33",
+  "url_final": "https://api.ror.org/v2/organizations/024mrxd33",
+  "metodo": "GET",
+  "estado_http": 200,
+  "content_type": "application/json",
+  "fecha_http": "Thu, 10 Dec 2026 16:47:09 GMT",
+  "saltos": [],
+  "cuerpo_guardado": true,
+  "recuperada_utc": "2026-12-10T16:47:09.647087+00:00",
+  "origen": "petición en vivo"
+}

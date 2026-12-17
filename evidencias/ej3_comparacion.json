@@ -1,0 +1,74 @@
+{
+  "título":{
+    "REST (Zenodo API)":"Soil hydrological properties of hedges of different ages on two soil reference soil groups in England",
+    "OAI-PMH (oai_dc)":"['Soil hydrological properties of hedges of different ages on two soil reference soil groups in England']"
+  },
+  "autores":{
+    "REST (Zenodo API)":"['Biffi, Sofia', 'Chapman, Pippa', 'Grayson, Richard', 'Ziv, Guy']",
+    "OAI-PMH (oai_dc)":"['Biffi, Sofia', 'Chapman, Pippa', 'Grayson, Richard', 'Ziv, Guy']"
+  },
+  "ORCID autores":{
+    "REST (Zenodo API)":"['0000-0002-7474-389X', '0000-0003-0438-6855', '0000-0003-3637-3987', '0000-0002-6776-0763']",
+    "OAI-PMH (oai_dc)":"ausente"
+  },
+  "afiliaciones":{
+    "REST (Zenodo API)":"['Aarhus University', 'University of Leeds']",
+    "OAI-PMH (oai_dc)":"ausente"
+  },
+  "fecha de publicación":{
+    "REST (Zenodo API)":"2025-08-20",
+    "OAI-PMH (oai_dc)":"['2025-08-20']"
+  },
+  "fecha creación \/ actualización":{
+    "REST (Zenodo API)":"2026-02-15T12:48:48.449189+00:00 \/ 2026-02-15T12:48:48.721746+00:00",
+    "OAI-PMH (oai_dc)":"ausente"
+  },
+  "datestamp OAI":{
+    "REST (Zenodo API)":"ausente",
+    "OAI-PMH (oai_dc)":"2026-02-15T12:48:48Z"
+  },
+  "ID local \/ OAI":{
+    "REST (Zenodo API)":"16912309",
+    "OAI-PMH (oai_dc)":"oai:zenodo.org:16912309"
+  },
+  "DOI de versión":{
+    "REST (Zenodo API)":"10.5281\/zenodo.16912309",
+    "OAI-PMH (oai_dc)":"['https:\/\/doi.org\/10.5281\/zenodo.16912309', 'oai:zenodo.org:16912309']"
+  },
+  "DOI de concepto":{
+    "REST (Zenodo API)":"10.5281\/zenodo.16912308",
+    "OAI-PMH (oai_dc)":"['https:\/\/doi.org\/10.1111\/sum.70179', 'https:\/\/doi.org\/10.5281\/zenodo.16912308']"
+  },
+  "versión":{
+    "REST (Zenodo API)":"ausente",
+    "OAI-PMH (oai_dc)":"ausente"
+  },
+  "licencia":{
+    "REST (Zenodo API)":"cc-by-4.0",
+    "OAI-PMH (oai_dc)":"['info:eu-repo\/semantics\/openAccess', 'Creative Commons Attribution 4.0 International', 'https:\/\/creativecommons.org\/licenses\/by\/4.0\/legalcode']"
+  },
+  "relaciones":{
+    "REST (Zenodo API)":"[{'identifier': '10.1111\/sum.70179', 'relation': 'isDescribedBy', 'resource_type': 'publication', 'scheme': 'doi'}]",
+    "OAI-PMH (oai_dc)":"['https:\/\/doi.org\/10.1111\/sum.70179', 'https:\/\/doi.org\/10.5281\/zenodo.16912308']"
+  },
+  "financiación":{
+    "REST (Zenodo API)":"[{'code': 'BB\/R005664\/1', 'internal_id': '00cwqg982::BB\/R005664\/1', 'funder': {'name': 'Biotechnology and Biological Sciences Research Council'}, 'title': 'Resilience of the UK Food System Programme', 'url': 'https:\/\/gtr.ukri.org\/projects?ref=BB%2FR005664%2F1'}]",
+    "OAI-PMH (oai_dc)":"ausente"
+  },
+  "tipo de recurso":{
+    "REST (Zenodo API)":"dataset",
+    "OAI-PMH (oai_dc)":"['info:eu-repo\/semantics\/other']"
+  },
+  "palabras clave":{
+    "REST (Zenodo API)":"ausente",
+    "OAI-PMH (oai_dc)":"['Hydrology\/statistics & numerical data', 'Flood risk management', 'Soil', 'Soil science', 'Soil water', 'Agroforestry']"
+  },
+  "sets OAI":{
+    "REST (Zenodo API)":"ausente",
+    "OAI-PMH (oai_dc)":"['openaire_data']"
+  },
+  "ficheros":{
+    "REST (Zenodo API)":"['Biffi_et_al_2026_unsaturated_hydr_conductivity_K.csv (27193 B, md5:43b15976730d01f15b462cd7f9d695ae)', 'Biffi_et_al_2026_soil_char_and_saturated_hydr_conductivity_Ksat.csv (50525 B, md5:ea7434b58965ed08bf47d7e82a36f4b1)']",
+    "OAI-PMH (oai_dc)":"ausente"
+  }
+}

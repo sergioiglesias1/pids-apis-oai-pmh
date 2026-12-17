@@ -1,0 +1,12 @@
+{
+  "url_solicitada": "https://orcid.org/0000-0002-1825-0097",
+  "url_final": "https://orcid.org/0000-0002-1825-0097",
+  "metodo": "GET",
+  "estado_http": 200,
+  "content_type": "text/html",
+  "fecha_http": "Thu, 10 Dec 2026 16:46:58 GMT",
+  "saltos": [],
+  "cuerpo_guardado": false,
+  "recuperada_utc": "2026-12-10T16:46:58.561376+00:00",
+  "origen": "petición en vivo"
+}

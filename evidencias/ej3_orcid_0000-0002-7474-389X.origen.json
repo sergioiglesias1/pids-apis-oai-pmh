@@ -1,0 +1,12 @@
+{
+  "url_solicitada": "https://pub.orcid.org/v3.0/0000-0002-7474-389X/person",
+  "url_final": "https://pub.orcid.org/v3.0/0000-0002-7474-389X/person",
+  "metodo": "GET",
+  "estado_http": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "fecha_http": "Thu, 10 Dec 2026 16:47:08 GMT",
+  "saltos": [],
+  "cuerpo_guardado": true,
+  "recuperada_utc": "2026-12-10T16:47:08.584042+00:00",
+  "origen": "petición en vivo"
+}

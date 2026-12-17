@@ -1,0 +1,12 @@
+{
+  "url_solicitada": "https://api.datacite.org/dois/10.5061/dryad.gtht76hmd",
+  "url_final": "https://api.datacite.org/dois/10.5061/dryad.gtht76hmd",
+  "metodo": "GET",
+  "estado_http": 200,
+  "content_type": "application/json; charset=utf-8",
+  "fecha_http": "Thu, 10 Dec 2026 16:46:56 GMT",
+  "saltos": [],
+  "cuerpo_guardado": true,
+  "recuperada_utc": "2026-12-10T16:46:56.270269+00:00",
+  "origen": "petición en vivo"
+}

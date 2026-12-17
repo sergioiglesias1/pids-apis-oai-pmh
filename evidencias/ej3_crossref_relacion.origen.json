@@ -1,0 +1,12 @@
+{
+  "url_solicitada": "https://api.crossref.org/works/10.1111/sum.70179",
+  "url_final": "https://api.crossref.org/works/10.1111/sum.70179",
+  "metodo": "GET",
+  "estado_http": 200,
+  "content_type": "application/json",
+  "fecha_http": "Thu, 10 Dec 2026 16:47:10 GMT",
+  "saltos": [],
+  "cuerpo_guardado": true,
+  "recuperada_utc": "2026-12-10T16:47:10.171934+00:00",
+  "origen": "petición en vivo"
+}

@@ -1,0 +1,21 @@
+{
+  "url_solicitada": "https://doi.org/10.5281/zenodo.25037588",
+  "url_final": "https://zenodo.org/records/25037588",
+  "metodo": "GET",
+  "estado_http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "fecha_http": "Thu, 10 Dec 2026 16:46:56 GMT",
+  "saltos": [
+    [
+      302,
+      "https://zenodo.org/doi/10.5281/zenodo.25037588"
+    ],
+    [
+      302,
+      "https://zenodo.org/records/25037588"
+    ]
+  ],
+  "cuerpo_guardado": false,
+  "recuperada_utc": "2026-12-10T16:46:56.974276+00:00",
+  "origen": "petición en vivo"
+}

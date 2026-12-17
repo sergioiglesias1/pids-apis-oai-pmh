@@ -1,0 +1,12 @@
+{
+  "url_solicitada": "https://api.gbif.org/v1/dataset/14d5676a-2c54-4f94-9023-1e8dcd822aa0",
+  "url_final": "https://api.gbif.org/v1/dataset/14d5676a-2c54-4f94-9023-1e8dcd822aa0",
+  "metodo": "GET",
+  "estado_http": 200,
+  "content_type": "application/json",
+  "fecha_http": "Thu, 10 Dec 2026 16:47:11 GMT",
+  "saltos": [],
+  "cuerpo_guardado": true,
+  "recuperada_utc": "2026-12-10T16:47:11.465294+00:00",
+  "origen": "petición en vivo"
+}

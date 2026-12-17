@@ -1,0 +1,12 @@
+{
+  "url_solicitada": "https://api.archives-ouvertes.fr/oai/hal/?verb=ListRecords&metadataPrefix=oai_dc&from=2026-12-01&until=2026-12-01",
+  "url_final": "https://api.archives-ouvertes.fr/oai/hal/?verb=ListRecords&metadataPrefix=oai_dc&from=2026-12-01&until=2026-12-01",
+  "metodo": "GET",
+  "estado_http": 200,
+  "content_type": "text/xml; charset=utf-8",
+  "fecha_http": "Thu, 10 Dec 2026 16:47:04 GMT",
+  "saltos": [],
+  "cuerpo_guardado": true,
+  "recuperada_utc": "2026-12-10T16:47:05.076825+00:00",
+  "origen": "petición en vivo"
+}
